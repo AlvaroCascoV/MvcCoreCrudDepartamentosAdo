@@ -1,0 +1,17 @@
+﻿@model Departamento
+
+@if (Model != null)
+{
+    <form method="post">
+        <label>Id</label>
+        <input type="text" name="deptNo" value="@Model.deptNo" class="form-control disabled" readonly />
+
+        <label>Nombre</label>
+        <input type="text" name="dNombre" value="@Model.dNombre" class="form-control" />
+
+        <label>Localidad</label>
+        <input type="text" name="localidad" value="@Model.localidad" class="form-control" />
+
+        <button class="btn btn-warning">Update</button>
+    </form>
+}
